@@ -56,3 +56,13 @@ SHA256 hash: 4ec942da52dafba02a2b47c8fd4cb35715b0262b13f94c940b56e7285a33fa86
 
 SHA512 hash: ebff194960d2fe75928bd7084d593dcc9efa29e499dde311c5c5ce85ee9b09598004bc6769ac1a8e575da913753c24f6ff6786ddb9b64eb08f261ae19f75aaa1
 
+---
+
+## ☕︎ Support
+
+If you found this project interesting and helpful, consider [buying me a coffee](https://buymeacoffee.com/runaque)!
+
+
+<a href="https://buymeacoffee.com/runaque" target="_blank">
+  <img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me A Coffee" style="height: 60px !important;width: 217px !important;" >
+</a>
