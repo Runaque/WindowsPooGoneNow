@@ -36,14 +36,14 @@ This script acts as a "digital toilet flush" for your C: drive. It dynamically d
 ## 🛠️ The Code (Quick Preview)
 The script utilizes a mix of Batch and PowerShell to ensure accuracy:
 
-```batch
-:: Example of the dynamic space calculation used in the script
+```bat
 for /f "tokens=*" %%a in ('powershell -command "$diff = %space_after% - %space_before%; if ($diff -lt 1) { [math]::Round($diff * 1024, 2).ToString() + ' MB' } else { [math]::Round($diff, 2).ToString() + ' GB' }"') do set total_freed=%%a
+```
 ⚠️ Disclaimer
 Fast Startup: Disabling Hibernation also disables Windows "Fast Startup." On modern SSDs, the difference is negligible (seconds), but it is a trade-off.
 
 Prefetch: Your apps might take 2 seconds longer to open the very first time after a flush as Windows rebuilds the cache.
-```
+
 ---
 
 ## 🔒 The Hashes
